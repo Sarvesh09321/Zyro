@@ -101,7 +101,7 @@ export default function Contact() {
                   Tell us about your project *
                   <textarea required rows={5} name="message" value={form.message} onChange={update} placeholder="Goals, timeline, links to inspiration…" className={`${inputClass} mt-2 resize-none font-normal`} />
                 </label>
-                <Button type="submit" variant="brand" className="w-full sm:w-auto">Send message</Button>
+                <Button type="submit" variant="brand" className="w-full sm:w-auto">Continue to WhatsApp</Button>
               </form>
             )}
           </div>

@@ -7,8 +7,8 @@ export const site = {
   name: 'The Zyro Digital Studio',
   shortName: 'Zyro',
   email: 'hello@zyrodigital.studio',
-  phone: '+91 90000 00000',
-  whatsapp: '919000000000', // country code + number, no "+" or spaces
+  phone: '+91 78791 23355',
+  whatsapp: '917879123355', // country code + number, no "+" or spaces
   address: 'Bengaluru, Karnataka, India',
   socials: [
     { label: 'Instagram', href: 'https://instagram.com' },
