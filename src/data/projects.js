@@ -1,0 +1,97 @@
+// Portfolio projects. "gradient" is a Tailwind class string used to draw each cover,
+// so the site needs no external image files and loads instantly.
+
+export const projectCategories = ['All', 'Web Design', 'Development', 'E-commerce', 'Branding']
+
+export const projects = [
+  {
+    id: 1,
+    title: 'Finlytic',
+    client: 'Fintech SaaS',
+    category: 'Web Design',
+    year: 2026,
+    gradient: 'from-violet-600 via-indigo-500 to-sky-400',
+    result: '+212% demo requests',
+    stats: [
+      { value: '+212%', label: 'Demo requests' },
+      { value: '3.1s → 0.9s', label: 'Load time' },
+    ],
+    tags: ['UI/UX', 'React', 'SEO'],
+    summary: 'A complete redesign of a finance dashboard marketing site for a Series A startup.',
+  },
+  {
+    id: 2,
+    title: 'Kaveri Organics',
+    client: 'D2C Food Brand',
+    category: 'E-commerce',
+    year: 2026,
+    gradient: 'from-emerald-500 via-lime-400 to-yellow-300',
+    result: '₹1.2 Cr in first 6 months',
+    stats: [
+      { value: '₹1.2 Cr', label: 'Revenue in 6 months' },
+      { value: '4.8%', label: 'Conversion rate' },
+    ],
+    tags: ['Shopify', 'Branding', 'Ads'],
+    summary: 'Brand refresh and Shopify store for an organic pantry brand going national.',
+  },
+  {
+    id: 3,
+    title: 'Orbit Health',
+    client: 'Healthcare Platform',
+    category: 'Development',
+    year: 2025,
+    gradient: 'from-rose-500 via-pink-500 to-orange-400',
+    result: '40k+ patients onboarded',
+    stats: [
+      { value: '40k+', label: 'Patients onboarded' },
+      { value: '99.9%', label: 'Uptime' },
+    ],
+    tags: ['Web app', 'React', 'Accessibility'],
+    summary: 'Appointment booking web app with real-time availability and WhatsApp reminders.',
+  },
+  {
+    id: 4,
+    title: 'Northwind Realty',
+    client: 'Real Estate',
+    category: 'Web Design',
+    year: 2025,
+    gradient: 'from-slate-800 via-slate-600 to-amber-400',
+    result: '3x qualified leads',
+    stats: [
+      { value: '3x', label: 'Qualified leads' },
+      { value: '-48%', label: 'Cost per lead' },
+    ],
+    tags: ['UI/UX', 'Development', 'Growth'],
+    summary: 'Premium property listing experience with map search and virtual tours.',
+  },
+  {
+    id: 5,
+    title: 'Lumen Coffee Co.',
+    client: 'Cafe Chain',
+    category: 'Branding',
+    year: 2025,
+    gradient: 'from-amber-700 via-orange-500 to-yellow-200',
+    result: '12 new outlets launched',
+    stats: [
+      { value: '12', label: 'Outlets launched' },
+      { value: '+85%', label: 'Instagram reach' },
+    ],
+    tags: ['Logo', 'Packaging', 'Guidelines'],
+    summary: 'Full brand identity, packaging and signage system for a fast-growing cafe chain.',
+  },
+  {
+    id: 6,
+    title: 'Stackwise Academy',
+    client: 'EdTech',
+    category: 'Development',
+    year: 2024,
+    gradient: 'from-cyan-500 via-blue-600 to-fuchsia-500',
+    result: '18k students enrolled',
+    stats: [
+      { value: '18k', label: 'Students enrolled' },
+      { value: '+140%', label: 'Organic traffic' },
+    ],
+    tags: ['React', 'CMS', 'SEO'],
+    summary: 'Course platform with a headless CMS, blog and SEO-led content engine.',
+  },
+]
